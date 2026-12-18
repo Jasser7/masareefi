@@ -103,6 +103,23 @@ class _HomeShellState extends State<HomeShell> {
       appBar: AppBar(
         title: Text(_titles[_index]),
         actions: [
+          if (_index <= 1)
+            Padding(
+              padding: const EdgeInsetsDirectional.only(end: 8),
+              child: FilledButton.icon(
+                onPressed: () => Navigator.of(context).push(
+                  MaterialPageRoute<void>(
+                    builder: (_) => EntryFormScreen(state: state),
+                  ),
+                ),
+                icon: const Icon(Icons.add, size: 18),
+                label: const Text("مصروف"),
+                style: FilledButton.styleFrom(
+                  visualDensity: VisualDensity.compact,
+                  padding: const EdgeInsetsDirectional.symmetric(horizontal: 14),
+                ),
+              ),
+            ),
           IconButton(
             icon: Icon(state.darkMode ? Icons.light_mode : Icons.dark_mode),
             tooltip: state.darkMode ? "الوضع النهاري" : "الوضع الليلي",
@@ -114,17 +131,6 @@ class _HomeShellState extends State<HomeShell> {
         animation: state,
         builder: (context, _) => screens[_index],
       ),
-      floatingActionButton: _index <= 1
-          ? FloatingActionButton.extended(
-              onPressed: () => Navigator.of(context).push(
-                MaterialPageRoute<void>(
-                  builder: (_) => EntryFormScreen(state: state),
-                ),
-              ),
-              icon: const Icon(Icons.add),
-              label: const Text("مصروف"),
-            )
-          : null,
       bottomNavigationBar: NavigationBar(
         selectedIndex: _index,
         onDestinationSelected: (index) => setState(() => _index = index),
