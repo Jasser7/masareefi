@@ -7,3 +7,11 @@
 canvaskit/** linguist-vendored
 flutter_service_worker.js linguist-generated
 version.json linguist-generated
+/index.html linguist-generated
+/manifest.json linguist-generated
+/favicon.png linguist-generated
+/flutter.js linguist-generated
+/flutter_bootstrap.js linguist-generated
+/.last_build_id linguist-generated
+/icons/** linguist-generated
+/assets/** linguist-generated
