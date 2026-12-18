@@ -6,8 +6,7 @@
 
 ## التجربة الحية
 
-<!-- TODO: رابط الديمو بعد النشر على GitHub Pages -->
-قريبًا.
+https://jasser7.github.io/masareefi/
 
 ## التشغيل
 
