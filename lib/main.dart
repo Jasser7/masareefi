@@ -14,7 +14,7 @@ void main() {
   runApp(const MizanyApp());
 }
 
-/// ميزاني — إدارة المصروفات الشخصية والميزانية وأهداف الادخار.
+/// مصاريفي — إدارة المصروفات الشخصية والميزانية وأهداف الادخار.
 class MizanyApp extends StatefulWidget {
   const MizanyApp({super.key});
 
@@ -43,13 +43,23 @@ class _MizanyAppState extends State<MizanyApp> {
       animation: _state,
       builder: (context, _) {
         return MaterialApp(
-          title: "ميزاني",
+          title: "مصاريفي",
           debugShowCheckedModeBanner: false,
           theme: AppTheme.light(),
           darkTheme: AppTheme.dark(),
           themeMode: _state.darkMode ? ThemeMode.dark : ThemeMode.light,
-          locale: const Locale("ar"),
+          // No pinned locale: direction follows the device language
+          // (Arabic device → RTL, English device → LTR). Unsupported
+          // locales fall back to Arabic.
           supportedLocales: const [Locale("ar"), Locale("en")],
+          localeResolutionCallback: (deviceLocale, supportedLocales) {
+            for (final supported in supportedLocales) {
+              if (supported.languageCode == deviceLocale?.languageCode) {
+                return supported;
+              }
+            }
+            return const Locale("ar");
+          },
           localizationsDelegates: const [
             GlobalMaterialLocalizations.delegate,
             GlobalWidgetsLocalizations.delegate,
@@ -78,7 +88,7 @@ class HomeShell extends StatefulWidget {
 class _HomeShellState extends State<HomeShell> {
   int _index = 0;
 
-  static const _titles = ["ميزاني", "المعاملات", "أهداف الادخار", "الإعدادات"];
+  static const _titles = ["مصاريفي", "المعاملات", "أهداف الادخار", "الإعدادات"];
 
   @override
   Widget build(BuildContext context) {

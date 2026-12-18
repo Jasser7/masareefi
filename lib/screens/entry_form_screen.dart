@@ -95,7 +95,7 @@ class _EntryFormScreenState extends State<EntryFormScreen> {
       body: Form(
         key: _formKey,
         child: ListView(
-          padding: const EdgeInsets.all(16),
+          padding: const EdgeInsetsDirectional.all(16),
           children: [
             SegmentedButton<bool>(
               segments: const [
@@ -159,7 +159,7 @@ class _EntryFormScreenState extends State<EntryFormScreen> {
             ),
             const SizedBox(height: 20),
             ListTile(
-              contentPadding: EdgeInsets.zero,
+              contentPadding: EdgeInsetsDirectional.zero,
               leading: const Icon(Icons.calendar_month),
               title: const Text("التاريخ"),
               subtitle: Text(formatDate(_date)),

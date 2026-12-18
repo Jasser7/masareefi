@@ -1,6 +1,6 @@
 import "package:flutter/material.dart";
 
-/// هوية ميزاني: أخضر مزرق (teal) هادي يوحي بالفلوس والنمو.
+/// هوية مصاريفي: أخضر مزرق (teal) هادي يوحي بالفلوس والنمو.
 class AppTheme {
   static const Color seed = Color(0xFF0E7C6B);
 

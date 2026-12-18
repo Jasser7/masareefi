@@ -16,12 +16,12 @@ class GoalsScreen extends StatelessWidget {
     final theme = Theme.of(context);
     final goals = state.goals;
     return ListView(
-      padding: const EdgeInsets.all(16),
+      padding: const EdgeInsetsDirectional.all(16),
       children: [
         Card(
           color: theme.colorScheme.secondaryContainer,
           child: Padding(
-            padding: const EdgeInsets.all(20),
+            padding: const EdgeInsetsDirectional.all(20),
             child: Row(
               children: [
                 Icon(Icons.savings,
@@ -52,7 +52,7 @@ class GoalsScreen extends StatelessWidget {
           for (final goal in goals) ...[
             Card(
               child: Padding(
-                padding: const EdgeInsets.all(16),
+                padding: const EdgeInsetsDirectional.all(16),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
@@ -202,7 +202,7 @@ class GoalsScreen extends StatelessWidget {
               ),
               const SizedBox(height: 12),
               ListTile(
-                contentPadding: EdgeInsets.zero,
+                contentPadding: EdgeInsetsDirectional.zero,
                 leading: const Icon(Icons.calendar_month),
                 title: Text(deadline == null
                     ? "اختار ميعاد مستهدف (اختياري)"

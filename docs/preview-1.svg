@@ -9,7 +9,7 @@
   <g clip-path="url(#screen)">
     <rect x="45" y="30" width="390" height="800" fill="#f4f7f7"/>
     <rect x="45" y="30" width="390" height="150" fill="url(#g)"/>
-    <text x="405" y="95" text-anchor="end" font-family="'Segoe UI', Tahoma, Arial, sans-serif" font-size="34" font-weight="bold" fill="#ffffff">ميزاني</text>
+    <text x="405" y="95" text-anchor="end" font-family="'Segoe UI', Tahoma, Arial, sans-serif" font-size="34" font-weight="bold" fill="#ffffff">مصاريفي</text>
     <text x="405" y="140" text-anchor="end" font-family="'Segoe UI', Tahoma, Arial, sans-serif" font-size="25" fill="#ffffff" opacity="0.9">رصيد الشهر والميزانية</text>
     
     <rect x="70" y="210" width="340" height="86" rx="18" fill="#ffffff"/>

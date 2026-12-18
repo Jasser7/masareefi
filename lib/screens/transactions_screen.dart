@@ -62,7 +62,7 @@ class _TransactionsScreenState extends State<TransactionsScreen> {
         [...expenseCategories, ...incomeCategories].toSet().toList();
 
     return ListView(
-      padding: const EdgeInsets.all(16),
+      padding: const EdgeInsetsDirectional.all(16),
       children: [
         TextField(
           decoration: const InputDecoration(
@@ -138,7 +138,8 @@ class _TransactionsScreenState extends State<TransactionsScreen> {
         const SizedBox(height: 16),
         Card(
           child: Padding(
-            padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
+            padding: const EdgeInsetsDirectional.symmetric(
+                horizontal: 16, vertical: 12),
             child: Row(
               mainAxisAlignment: MainAxisAlignment.spaceBetween,
               children: [

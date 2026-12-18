@@ -26,12 +26,12 @@ class DashboardScreen extends StatelessWidget {
     final months = state.lastMonths(4);
 
     return ListView(
-      padding: const EdgeInsets.all(16),
+      padding: const EdgeInsetsDirectional.all(16),
       children: [
         Card(
           color: theme.colorScheme.primaryContainer,
           child: Padding(
-            padding: const EdgeInsets.all(20),
+            padding: const EdgeInsetsDirectional.all(20),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
@@ -77,7 +77,7 @@ class DashboardScreen extends StatelessWidget {
         const SectionTitle(title: "الميزانية الشهرية"),
         Card(
           child: Padding(
-            padding: const EdgeInsets.all(16),
+            padding: const EdgeInsetsDirectional.all(16),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
@@ -124,7 +124,7 @@ class DashboardScreen extends StatelessWidget {
         const SectionTitle(title: "مصروفاتك رايحة فين؟"),
         Card(
           child: Padding(
-            padding: const EdgeInsets.all(16),
+            padding: const EdgeInsetsDirectional.all(16),
             child: breakdown.isEmpty
                 ? const EmptyState(
                     icon: Icons.pie_chart_outline,
@@ -148,7 +148,8 @@ class DashboardScreen extends StatelessWidget {
                       const SizedBox(height: 16),
                       for (final entry in breakdown.entries)
                         Padding(
-                          padding: const EdgeInsets.symmetric(vertical: 4),
+                          padding: const EdgeInsetsDirectional.symmetric(
+                              vertical: 4),
                           child: Row(
                             children: [
                               Container(
@@ -178,7 +179,7 @@ class DashboardScreen extends StatelessWidget {
                         ),
                       for (final entry in breakdown.entries)
                         Padding(
-                          padding: const EdgeInsets.only(bottom: 8),
+                          padding: const EdgeInsetsDirectional.only(bottom: 8),
                           child: Row(
                             children: [
                               Icon(
@@ -210,7 +211,7 @@ class DashboardScreen extends StatelessWidget {
         const SectionTitle(title: "الدخل والمصروف آخر شهور"),
         Card(
           child: Padding(
-            padding: const EdgeInsets.all(16),
+            padding: const EdgeInsetsDirectional.all(16),
             child: MonthlyBarsChart(
               bars: [
                 for (final m in months)

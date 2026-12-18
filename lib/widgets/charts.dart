@@ -199,7 +199,8 @@ class MonthlyBarsChart extends StatelessWidget {
       height: math.max(4.0, ratio * (height - 8)),
       decoration: BoxDecoration(
         color: color,
-        borderRadius: const BorderRadius.vertical(top: Radius.circular(5)),
+        borderRadius:
+            const BorderRadiusDirectional.vertical(top: Radius.circular(5)),
       ),
     );
   }
