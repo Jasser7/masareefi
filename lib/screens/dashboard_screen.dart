@@ -270,7 +270,7 @@ class DashboardScreen extends StatelessWidget {
               ],
             ),
           ),
-        const SizedBox(height: 96),
+        const SizedBox(height: 16),
       ],
     );
   }

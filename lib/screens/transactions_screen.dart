@@ -216,7 +216,7 @@ class _TransactionsScreenState extends State<TransactionsScreen> {
               ],
             ),
           ),
-        const SizedBox(height: 96),
+        const SizedBox(height: 16),
       ],
     );
   }
